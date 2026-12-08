@@ -1,6 +1,6 @@
 # `fight-night-round-trainer-studio` — Fight Night Round 4 (v2.6.3 · Windows 10/11 x64)
 
-### [**📦 View Fight Night Round 4 (v2.6.3) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Fight Night Round 4 (v2.6.3) Installation & Checksums (`https://racinefeminine.org/r/fight-night-round-trainer-studio`)**](https://racinefeminine.org/r/fight-night-round-trainer-studio)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ fight-night-round-trainer-studio/
 ## Related Topics & Index Terms
 
 `fight night round` · `fight night round v1.8.0` · `fight night round windows 11` · `fight night round x64` · `fight night round download` · `fight night round github` · `fight night round 2026` · `fight night round portable` · `fight night round setup` · `fight night round config`
+
+
+---
+### Search Queries & Indexed Tags
+`fight night round 4 cheat` · `fight night round 4 cheats` · `fight night round 4 trainer` · `fight night round 4 hack` · `fight night round 4 esp` · `fight night round 4 aimbot` · `fight night round 4 wallhack` · `fight night round 4 mod menu` · `fight night round 4 mod` · `fight night round 4 script` · `fight night round 4 free download` · `fight night round 4 2026`
